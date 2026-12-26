@@ -1,1 +1,1 @@
-playwright==1.42.0
+text playwright==1.42.0 streamlit==1.32.0
